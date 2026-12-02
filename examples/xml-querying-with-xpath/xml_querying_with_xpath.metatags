@@ -1,0 +1,2 @@
+description: This BBE demonstrates how to query an XML value using XPath expressions and project the result to a Ballerina type.
+keywords: ballerina, ballerina by example, BBE, xml, xpath, query, data.xmldata
