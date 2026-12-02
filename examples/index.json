@@ -1362,6 +1362,14 @@
         "verifyOutput": true,
         "isLearnByExample": true,
         "needCentral": false
+      },
+      {
+        "name": "XML querying with XPath",
+        "url": "xml-querying-with-xpath",
+        "verifyBuild": true,
+        "verifyOutput": true,
+        "isLearnByExample": true,
+        "needCentral": false
       }
     ]
   },

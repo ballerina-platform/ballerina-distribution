@@ -1,0 +1,7 @@
+$ bal run xml_querying_with_xpath.bal
+The Hobbit
+18.99
+3
+<title>The Hobbit</title><title>A Brief History of Time</title>
+<title>The Hobbit</title><title>A Game of Thrones</title>
+Value: <title>The Hobbit</title> cannot be converted to type: int
