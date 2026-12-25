@@ -4,7 +4,7 @@ Ballerina supports Observability out of the box, and Tracing is one of the three
 
 You can trace the code blocks and measure the time incurred during the actual runtime execution. Also, you can choose to hook the measurement with the default trace created or can create a completely new trace.
 
->**Info:** For more information about configs and observing applications, see [Observe Ballerina programs](/learn/observe-ballerina-programs/).
+>**Info:** For more information about configs and observing applications, see [Overview of Ballerina observability](/learn/overview-of-ballerina-observability/).
 
 ::: code tracing.bal :::
 
